@@ -12,12 +12,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 
-/**
- * Main — entry point for MediTrack.
- *
- * Supports optional --loadData flag to seed from CSV files.
- * Demonstrates: menu-driven UI, command-line args, full application flow.
- */
 public class Main {
 
     private static final DoctorService      doctorService      = new DoctorService();
